@@ -1,175 +1,54 @@
-<!-- Heading -->
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=45&duration=2000&pause=2000&color=00F0FF&center=true&vCenter=true&width=1200&lines=Hi+there,+I'm+Satvik+Vansh+;Open+to+Full-Time+SDE+Roles;Building+Scalable+%26+Impactful+Solutions;1858++Rated+on+Leetcode+(Top+6%)" alt="Typing SVG" />
-  <p align="center">
-    <a href="https://satvikvansh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-satvikvansh.vercel.app-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
-    <a href="mailto:satvikvansh@gmail.com"><img src="https://img.shields.io/badge/Email-satvikvansh%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-    <a href="https://www.linkedin.com/in/satvik-vansh/"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white" alt="LinkedIn"></a>
-  </p>
-  <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=satvikxvansh&label=Profile+Views&color=5EF72C&style=flat-square" />
-    <img src="https://img.shields.io/github/followers/satvikxvansh?label=FOLLOWERS&style=flat-square&color=blue" alt="GitHub Followers">
-    <img src="https://img.shields.io/github/stars/satvikxvansh?label=STARS&style=flat-square&color=yellow" alt="GitHub Stars">
-  </p>
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./public/images/banner-dark.svg">
+  <img src="./public/images/banner-light.svg" alt="Satvik Vansh, software engineer, full-stack and backend" width="100%">
+</picture>
 
-<!-- About Me -->
-<h1 align = "center">Who I Am</h1>
-<div>
-  I'm a final-year ECE student at BIT Mesra (graduating 2027). I spend most of my time building full-stack web apps, solving competitive programming problems (1000+ DSA problems, LeetCode Knight), and going down rabbit holes about how distributed systems actually work.
+[Portfolio](https://satvikvansh.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/satvik-vansh/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/satvikxvansh/) &nbsp;·&nbsp; [Email](mailto:satvikvansh@gmail.com)
 
-A few things I'm proud of from the past year:
+I'm a final-year Electronics and Communication Engineering student at BIT Mesra, graduating in 2027. I build full-stack web applications, and I'm most interested in the backend: real-time systems, search, and how distributed systems behave under load. I care a lot about whether what I build actually works when people use it.
 
-- **Codefolio**: An app to organize all your coding profiles in a single place and track your progress.
-- **GithubGPT**: Developed a GitHub-aware RAG assistant.
-- **Multiplayer Typing Racer**: An online socket.io based 1v1-5 multiplayer typing racer game.
-- **Smart Mess Management**: A full-stack digital solution for hostel mess management.
+**I'm looking for full-time SDE roles starting in 2027**, and I'm open to remote or freelance work until then.
 
+## Projects
 
-I care a lot about whether what I build actually works when people use it.
+### GitHub-GPT
 
-I'm looking for **full-time SDE roles starting 2027**, and I'm also open to remote work or freelance collaborations if you're building something interesting in the meantime.
+Answers questions about any public GitHub repository, citing the exact lines it used at the commit it indexed. Combining keyword and vector search put the right file in the top 8 results for 95.7% of a 47-question benchmark, up from 80.9% with vector search alone.
 
-  <img src="./public/space_shooter.gif" alt="Satvik Vansh" />
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-</div>
+Python, FastAPI, PostgreSQL (pgvector), LangChain, React, TypeScript<br>
+[Live demo](https://usegithubgpt.vercel.app/) &nbsp;·&nbsp; [Source](https://github.com/satvikxvansh/github-GPT-using-RAG)
 
-<!-- GitHub Stats -->
-<div align="center">
-  <h1>📊 GitHub Stats</h1>
-  <br>
-  <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=satvikxvansh&theme=tokyonight" width="100%">
-    <br><br>
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=satvikxvansh&theme=tokyonight" width="32%">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=satvikxvansh&theme=tokyonight" width="32%">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=satvikxvansh&theme=tokyonight&utcOffset=+5" width="32%">
-  </p>
-  <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/walidbosso/walidbosso/pacman/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/walidbosso/walidbosso/pcman/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/walidbosso/walidbosso/pacman/pacman-contribution-graph-dark.svg" width="100%">
-  </picture>
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</div>
+### Pace
 
-<!-- Coding Activity -->
-<div align="center">
-  <h1>📈 Coding Activity</h1>
-  <br>
-  <a href="https://leetcode.com/u/satvikxvansh/">
-    <img src="https://leetcard.jacoblin.cool/satvikxvansh?theme=dark&font=Fira%20Code&ext=contest&border=0&radius=10&animation=true" alt="LeetCode Stats">
-  </a>
-  <br><br>
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</div>
+A real-time typing race for up to four players per room, with speed, accuracy and placement all computed on the server. In load tests, the deployed server handled 200 concurrent players across 50 rooms at a median latency of 141 ms, with no failed races.
 
-<!-- Experience -->
+Next.js, TypeScript, Node.js, Socket.IO<br>
+[Live demo](https://gettypingracer.vercel.app) &nbsp;·&nbsp; [Source](https://github.com/satvikxvansh/multiplayer-typing-racer)
 
+### CanteenIQ
 
-<!-- Technical Stack -->
-<div align="center">
-  <h1>🛠️ Technical Arsenal</h1>
-  <p><b>Core Languages & Databases</b></p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,java,python,js,ts,mongodb,postgres,mysql,redis&theme=dark&perline=12" alt="Core">
-  <p><b>Frontend & Design</b></p>
-  <img src="https://skillicons.dev/icons?i=react,next,tailwind,css,html,figma&theme=dark&perline=12" alt="Frontend"> 
-  <p><b>Backend, Cloud & DevOps</b></p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,graphql,linux,vercel&theme=dark&perline=14" alt="Backend">
-  <p><b>Tools</b></p>
-  <img src="https://skillicons.dev/icons?i=py,git,postman,vscode&theme=dark&perline=12" alt="AI Tools">
-  <br><br>
-  <p>
-    <img src="https://img.shields.io/badge/Microservices-0F172A?style=flat-square&logo=docker&logoColor=00F0FF" alt="Microservices">
-    <img src="https://img.shields.io/badge/REST_API-0F172A?style=flat-square&logo=api&logoColor=00F0FF" alt="REST">
-    <img src="https://img.shields.io/badge/JWT_Auth-0F172A?style=flat-square&logo=jsonwebtokens&logoColor=00F0FF" alt="JWT">
-  </p>
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-</div>
+A hostel mess management system designed for BIT Mesra. Students track attendance, fees and meal requests; administrators handle approvals, menus and expenses through role-based access. Includes a prototype service that forecasts attendance and food waste.
 
-<!-- Projects -->
-<div align="center">
-  <h1> Projects</h1>
-  <table align="center">
-    <tr>
-      <td width="50%" valign="top">
-        <h3 align="center">Codefolio</h3>
-        <div align="center">
-          <a href="https://github.com/satvikxvansh/codefolio" target="_blank">
-            <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
-          </a>
-          <a href="https://getcodefolio.vercel.app/" target="_blank">
-            <img src="https://img.shields.io/badge/LIVE_DEMO-00C7B7?style=for-the-badge&logo=vercel&logoColor=white">
-          </a>
-        </div>
-        <p align="center"><b>React.js · JavaScript · RESTful APIs</b></p>
-        <ul>
-          <li>An app to organize all your coding profiles in a single place and track your progress.</li>
-        </ul>
-      </td>
-      <td width="50%" valign="top">
-        <h3 align="center">CanteenIQ - Smart Mess Management</h3>
-        <div align="center">
-          <a href="https://github.com/satvikxvansh/smart-mess-management" target="_blank">
-            <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
-          </a>
-          <a href="https://getcanteeniq.vercel.app/" target="_blank">
-            <img src="https://img.shields.io/badge/LIVE_DEMO-00C7B7?style=for-the-badge&logo=vercel&logoColor=white">
-          </a>
-        </div>
-        <p align="center"><b>React.js · JavScript · MongoDB · Flask</b></p>
-        <ul>
-          <li>A full-stack digital solution for hostel mess management at Birla Institute of Technology, Mesra.</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <h3 align="center">TypingRacer</h3>
-        <div align="center">
-          <a href="https://github.com/satvikxvansh/multiplayer-typing-racer" target="_blank">
-            <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
-          </a>
-          <a href="https://gettypingracer.vercel.app" target="_blank">
-            <img src="https://img.shields.io/badge/LIVE_DEMO-00C7B7?style=for-the-badge&logo=vercel&logoColor=white">
-          </a>
-        </div>
-        <p align="center"><b>TypeScript · Next.js · Socket.io </b></p>
-        <ul>
-          <li>A scalable multiplayer typing racer platform made using websockets.</li>
-        </ul>
-      </td>
-      <td width="50%" valign="top">
-        <h3 align="center">Portfolio Website</h3>
-        <div align="center">
-          <a href="https://github.com/satvikvansh/whoami" target="_blank">
-            <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white">
-          </a>
-          <a href="https://satvikxvansh.vercel.app/" target="_blank">
-            <img src="https://img.shields.io/badge/LIVE_DEMO-00C7B7?style=for-the-badge&logo=vercel&logoColor=white">
-          </a>
-        </div>
-        <p align="center"><b>React · TailwindCSS</b></p>
-        <ul>
-          <li>✅ 30% reduction in check-in time</li>
-          <li>✅ Offline validation support</li>
-        </ul>
-      </td>
-    </tr>
-  </table>
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</div>
+React, Node.js, Express, MongoDB, Flask<br>
+[Live demo](https://getcanteeniq.vercel.app/) &nbsp;·&nbsp; [Source](https://github.com/satvikxvansh/smart-mess-management)
 
-<!-- Achievements -->
+### Codefolio
 
-<!-- Random Dev Quote -->
-<div align="center">
-  </br>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
-  <img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%">
-  <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2000&pause=1000&color=A9FEF7&center=true&width=500&lines=Look+my+projects!+⭐;Let's+connect+and+collaborate!;Open+to+exciting+opportunities!" alt="Thanks" />
-</p>
-</div>
+Brings competitive programming profiles from LeetCode, Codeforces and other platforms into one dashboard, with ratings, contest history, streaks and side-by-side comparison with friends.
+
+React, Node.js, Express, MongoDB<br>
+[Live demo](https://getcodefolio.vercel.app/) &nbsp;·&nbsp; [Source](https://github.com/satvikxvansh/codefolio)
+
+## Competitive programming
+
+LeetCode Knight with a contest rating of 1858, in the top 6.3% of contest participants. I've solved more than 1,000 data structures and algorithms problems across platforms.
+
+## Technical skills
+
+| Area | Technologies |
+| :-- | :-- |
+| **Languages** | C++, C, Java, Python, JavaScript, TypeScript |
+| **Backend** | Node.js, Express, FastAPI, Flask, GraphQL, REST, Socket.IO |
+| **Frontend** | React, Next.js, Tailwind CSS, HTML, CSS |
+| **Databases** | PostgreSQL, MongoDB, MySQL, Redis |
+| **Tools** | Git, Docker, Linux, Postman, Vercel, Figma |

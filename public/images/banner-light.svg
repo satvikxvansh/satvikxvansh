@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 190" role="img" aria-labelledby="t">
+  <title id="t">Satvik Vansh, software engineer</title>
+  <style>
+    text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; }
+    .p { stroke-dasharray: 7 200; stroke-dashoffset: 8; animation: send 9s linear infinite; }
+    .p1 { animation-delay: 4.5s; }
+    @keyframes send { 0% { stroke-dashoffset: 8; } 40%, 100% { stroke-dashoffset: -101; } }
+    @media (prefers-reduced-motion: reduce) { .p { animation: none; } }
+  </style>
+  <g fill="none" stroke="#d1d9e0" stroke-width="1.5">
+    <path d="M560 100L640 52"/>
+    <path d="M560 100L648 142"/>
+    <path d="M640 52L730 92"/>
+    <path d="M648 142L730 92"/>
+    <path d="M730 92L800 44"/>
+    <path d="M730 92L806 146"/>
+    <path d="M640 52L800 44"/>
+    <path d="M648 142L806 146"/>
+  </g>
+  <g fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="butt">
+    <path class="p p0" pathLength="100" d="M560 100L640 52L730 92L806 146"/>
+    <path class="p p1" pathLength="100" d="M560 100L648 142L730 92L800 44"/>
+  </g>
+  <g fill="#ffffff" stroke="#afb8c1" stroke-width="1.5">
+    <circle cx="560" cy="100" r="5"/>
+    <circle cx="640" cy="52" r="5"/>
+    <circle cx="648" cy="142" r="5"/>
+    <circle cx="730" cy="92" r="5"/>
+    <circle cx="800" cy="44" r="5"/>
+    <circle cx="806" cy="146" r="5"/>
+  </g>
+  <text x="2" y="92" font-size="46" font-weight="600" letter-spacing="-0.8" fill="#1f2328">Satvik Vansh</text>
+  <text x="4" y="130" font-size="23" fill="#59636e">Software engineer, full-stack and backend</text>
+</svg>
